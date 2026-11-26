@@ -11,43 +11,6 @@ MA / AR
 ADF test
 trend
 seizoensdecompositie
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+AIC BIC
 
 
