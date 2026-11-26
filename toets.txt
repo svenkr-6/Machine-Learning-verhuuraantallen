@@ -1,0 +1,16 @@
+formules voor linear regression / lagging / etc  
+
+
+time series
+cross validation
+fourier analyse --> en filter
+SARIMAX
+lagging en bagging
+autocorrelaties ACF / PACF
+MA / AR
+ADF test
+trend
+seizoensdecompositie
+AIC BIC
+
+
